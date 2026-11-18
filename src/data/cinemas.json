@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "binjai-supermall",
+    "name": "Binjai Supermall RyC",
+    "city": "Binjai",
+    "address": "Binjai Supermall, Jl. Soekarno - Hatta No. 14, Binjai",
+    "studios": {
+      "gold": 1,
+      "silver": 5
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "sun-plaza",
+    "name": "Sun Plaza RyC",
+    "city": "Medan",
+    "address": "Sun Plaza Medan, Jl. KH. Zainul Arifin No. 7, Medan",
+    "studios": {
+      "imax": 1,
+      "fourdx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "plaza-medan-fair",
+    "name": "Plaza Medan Fair RyC",
+    "city": "Medan",
+    "address": "Plaza Medan Fair, Jl. Gatot Subroto No. 30, Medan",
+    "studios": {
+      "imax": 1,
+      "screenx": 1,
+      "fourdx": 1,
+      "gold": 1,
+      "silver": 4
+    },
+    "totalStudios": 8
+  },
+  {
+    "id": "focal-point",
+    "name": "Focal Point RyC",
+    "city": "Medan",
+    "address": "Focal Point Medan, Jl. Ring Road / Gagak Hitam, Medan",
+    "studios": {
+      "gold": 1,
+      "silver": 6
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "lippo-plaza-medan",
+    "name": "Lippo Plaza Medan RyC",
+    "city": "Medan",
+    "address": "Lippo Plaza Medan, Jl. Imam Bonjol No. 6, Medan",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "siantar-city-square",
+    "name": "Siantar City Square RyC",
+    "city": "Pematang Siantar",
+    "address": "Siantar City Square, Jl. Asahan, Pematang Siantar",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "raya-padang",
+    "name": "Raya Padang RyC",
+    "city": "Padang",
+    "address": "Jl. M. Yamin No. 12, Belakang Pondok, Padang",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "mal-mandau-city",
+    "name": "Mandau City RyC",
+    "city": "Duri",
+    "address": "Mal Mandau City, Jl. Jenderal Sudirman, Duri, Bengkalis",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "living-world-pekanbaru",
+    "name": "Living World Pekanbaru RyC",
+    "city": "Pekanbaru",
+    "address": "Living World Pekanbaru, Jl. Soekarno - Hatta, Pekanbaru",
+    "studios": {
+      "imax": 1,
+      "fourdx": 1,
+      "gold": 1,
+      "silver": 3,
+      "screenx": 1
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "citra-plaza",
+    "name": "Citra Plaza RyC",
+    "city": "Pekanbaru",
+    "address": "Citra Plaza, Jl. Tuanku Tambusai, Pekanbaru",
+    "studios": {
+      "silver": 3
+    },
+    "totalStudios": 3
+  },
+  {
+    "id": "holiday-pekanbaru",
+    "name": "Holiday RyC",
+    "city": "Pekanbaru",
+    "address": "Holiday Pekanbaru, Jl. Riau No. 147, Pekanbaru",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "mal-pekanbaru",
+    "name": "Mal Pekanbaru RyC",
+    "city": "Pekanbaru",
+    "address": "Mal Pekanbaru, Jl. Jend. Sudirman No. 61, Pekanbaru",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "transmart-pekanbaru",
+    "name": "Transmart Pekanbaru RyC",
+    "city": "Pekanbaru",
+    "address": "Transmart Pekanbaru, Jl. Soekarno - Hatta No. 49, Pekanbaru",
+    "studios": {
+      "silver": 6
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "lippo-plaza-lubuklinggau",
+    "name": "Lippo Plaza Lubuklinggau RyC",
+    "city": "Lubuklinggau",
+    "address": "Lippo Plaza Lubuklinggau, Jl. Yos Sudarso, Lubuklinggau",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "lippo-plaza-jambi",
+    "name": "Lippo Plaza Jambi RyC",
+    "city": "Jambi",
+    "address": "Lippo Plaza Jambi, Jl. Mayor Abdul Karta Wirana, Jambi",
+    "studios": {
+      "silver": 6
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "grand-batam-mall",
+    "name": "Grand Batam RyC",
+    "city": "Batam",
+    "address": "Grand Batam Mall, Jl. Pembangunan, Batu Selicin, Batam",
+    "studios": {
+      "imax": 1,
+      "fourdx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 2
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "park-avenue-batam",
+    "name": "Park Avenue RyC",
+    "city": "Batam",
+    "address": "Park Avenue Batam, Batam Centre, Batam",
+    "studios": {
+      "imax": 1,
+      "screenx": 1,
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "ksquare-batam",
+    "name": "KSquare RyC",
+    "city": "Batam",
+    "address": "Komp. KSquare, Sungai Panas, Batam Kota, Batam",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "mall-botania-2",
+    "name": "Mall Botania 2 RyC",
+    "city": "Batam",
+    "address": "Mall Botania 2, Jl. Raja Alikelana, Batam",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "citimall-prabumulih",
+    "name": "Citimall Prabumulih RyC",
+    "city": "Prabumulih",
+    "address": "Citimall Prabumulih, Jl. Lingkar Timur, Prabumulih",
+    "studios": {
+      "silver": 6
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "palembang-icon",
+    "name": "Palembang Icon RyC",
+    "city": "Palembang",
+    "address": "Palembang Icon Mall, Jl. POM IX, Palembang",
+    "studios": {
+      "imax": 1,
+      "screenx": 1,
+      "fourdx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 8
+  },
+  {
+    "id": "social-market",
+    "name": "Social Market RyC",
+    "city": "Palembang",
+    "address": "Social Market, Jl. Veteran No. 999, Palembang",
+    "studios": {
+      "diamond": 1,
+      "gold": 1,
+      "silver": 4
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "ptc-mall",
+    "name": "PTC Mall RyC",
+    "city": "Palembang",
+    "address": "PTC Mall, Jl. R. Sukamto No. 8A, Palembang",
+    "studios": {
+      "gold": 1,
+      "silver": 6
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "transmart-palembang",
+    "name": "Transmart Palembang RyC",
+    "city": "Palembang",
+    "address": "Transmart Palembang, Jl. Radial No. 1, Palembang",
+    "studios": {
+      "silver": 6
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "grand-mall-lampung",
+    "name": "Grand Mall Lampung RyC",
+    "city": "Bandar Lampung",
+    "address": "Grand Mall Lampung, Jl. Raden Intan No. 88, Bandar Lampung",
+    "studios": {
+      "diamond": 1,
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "transmart-lampung",
+    "name": "Transmart Lampung RyC",
+    "city": "Bandar Lampung",
+    "address": "Transmart Lampung, Jl. Sultan Agung No. 283, Bandar Lampung",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "ecoplaza-citra-maja",
+    "name": "Ecoplaza Citra Maja RyC",
+    "city": "Serang",
+    "address": "Citra Maja Raya, Maja, Serang",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "mall-of-serang",
+    "name": "Mall of Serang RyC",
+    "city": "Serang",
+    "address": "Mall of Serang, Jl. Akses Tol Serang Timur, Serang",
+    "studios": {
+      "silver": 7
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "maxxbox-lippo-village",
+    "name": "Maxxbox Lippo Village RyC",
+    "city": "Tangerang",
+    "address": "Maxxbox Lippo Village Karawaci, Tangerang",
+    "studios": {
+      "imax": 1,
+      "screenx": 1,
+      "fourdx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 8
+  },
+  {
+    "id": "ecoplaza-citraraya",
+    "name": "Ecoplaza Citraraya RyC",
+    "city": "Tangerang",
+    "address": "Ecoplaza CitraRaya, Cikupa, Tangerang",
+    "studios": {
+      "gold": 1,
+      "silver": 5
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "grand-batavia",
+    "name": "Grand Batavia RyC",
+    "city": "Tangerang",
+    "address": "Grand Batavia, Pasar Kemis, Tangerang",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "mall-ciputra-tangerang",
+    "name": "Mall Ciputra Tangerang RyC",
+    "city": "Tangerang",
+    "address": "Mall Ciputra Tangerang, Panongan, Tangerang",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "paradise-walk-serpong",
+    "name": "Paradise Walk RyC",
+    "city": "Tangerang",
+    "address": "Paradise Walk Serpong City, Setu, Tangerang Selatan",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "teraskota",
+    "name": "TerasKota RyC",
+    "city": "Tangerang",
+    "address": "TerasKota CBD Lot VII B, BSD City, Serpong, Tangerang",
+    "studios": {
+      "gold": 1,
+      "silver": 6
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "citiplaza-kutabumi",
+    "name": "Citiplaza Kutabumi RyC",
+    "city": "Tangerang",
+    "address": "Citiplaza Kutabumi, Pasar Kemis, Tangerang",
+    "studios": {
+      "silver": 2
+    },
+    "totalStudios": 2
+  },
+  {
+    "id": "foodmosphere",
+    "name": "Foodmosphere RyC",
+    "city": "Tangerang",
+    "address": "Foodmosphere, Gading Serpong, Tangerang",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "transmart-graha",
+    "name": "Transmart Graha RyC",
+    "city": "Tangerang",
+    "address": "Transmart Graha Raya Bintaro, Tangerang Selatan",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "lippo-plaza-keboen-raya",
+    "name": "Lippo Plaza Keboen Raya RyC",
+    "city": "Bogor",
+    "address": "Lippo Plaza Keboen Raya, Jl. Malabar No. 17A, Bogor",
+    "studios": {
+      "gold": 1,
+      "silver": 4
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "lippo-plaza-ekolokasari",
+    "name": "Lippo Plaza Ekolokasari RyC",
+    "city": "Bogor",
+    "address": "Lippo Plaza Ekolokasari, Jl. Siliwangi No. 123, Bogor",
+    "studios": {
+      "gold": 1,
+      "silver": 5
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "vivo-sentul",
+    "name": "Vivo Sentul RyC",
+    "city": "Bogor",
+    "address": "Vivo Mall Sentul, Jl. Raya Bogor KM 50, Bogor",
+    "studios": {
+      "silver": 7
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "depok-mall",
+    "name": "Depok Mall RyC",
+    "city": "Depok",
+    "address": "Dmall Depok, Jl. Margonda Raya No. 88, Depok",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "dtc-depok",
+    "name": "DTC Depok RyC",
+    "city": "Depok",
+    "address": "Depok Town Center, Jl. Raya Sawangan No. 1, Depok",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "depok-town-square",
+    "name": "Depok Town Square RyC",
+    "city": "Depok",
+    "address": "Depok Town Square (Detos), Jl. Margonda Raya No. 1, Depok",
+    "studios": {
+      "silver": 6
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "grand-indonesia",
+    "name": "Grand Indonesia RyC",
+    "city": "Jakarta",
+    "address": "West Mall Lantai 8, Grand Indonesia, Jl. M.H. Thamrin, Jakarta Pusat",
+    "studios": {
+      "imax": 1,
+      "screenx": 1,
+      "fourdx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 6
+    },
+    "totalStudios": 11
+  },
+  {
+    "id": "central-park",
+    "name": "Central Park RyC",
+    "city": "Jakarta",
+    "address": "Central Park Mall Lantai 3, Jl. Letjen S. Parman, Jakarta Barat",
+    "studios": {
+      "imax": 1,
+      "screenx": 1,
+      "fourdx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 5
+    },
+    "totalStudios": 10
+  },
+  {
+    "id": "pacific-place",
+    "name": "Pacific Place RyC",
+    "city": "Jakarta",
+    "address": "Pacific Place Mall Level 6, SCBD, Sudirman, Jakarta Selatan",
+    "studios": {
+      "imax": 1,
+      "fourdx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "aeon-mall-jgc",
+    "name": "Aeon Mall JGC RyC",
+    "city": "Jakarta",
+    "address": "Aeon Mall Jakarta Garden City Lantai 3, Cakung, Jakarta Timur",
+    "studios": {
+      "imax": 1,
+      "screenx": 1,
+      "fourdx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 4
+    },
+    "totalStudios": 9
+  },
+  {
+    "id": "pik-avenue",
+    "name": "PIK Avenue RyC",
+    "city": "Jakarta",
+    "address": "PIK Avenue Lantai 3, Pantai Indah Kapuk, Jakarta Utara",
+    "studios": {
+      "imax": 1,
+      "fourdx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 1
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "senayan-park",
+    "name": "Senayan Park RyC",
+    "city": "Jakarta",
+    "address": "Senayan Park (SPARK) Lantai 2, Jl. Gerbang Pemuda, Jakarta Pusat",
+    "studios": {
+      "imax": 1,
+      "screenx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "mall-of-indonesia",
+    "name": "Mall of Indonesia RyC",
+    "city": "Jakarta",
+    "address": "Mall of Indonesia Lantai 2, Kelapa Gading, Jakarta Utara",
+    "studios": {
+      "imax": 1,
+      "screenx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "the-park-pejaten",
+    "name": "The Park Pejaten RyC",
+    "city": "Jakarta",
+    "address": "The Park Pejaten Lantai 3, Pasar Minggu, Jakarta Selatan",
+    "studios": {
+      "imax": 1,
+      "fourdx": 1,
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "ashta",
+    "name": "Ashta RyC",
+    "city": "Jakarta",
+    "address": "Ashta District 8, SCBD Senopati, Jakarta Selatan",
+    "studios": {
+      "diamond": 1,
+      "gold": 2,
+      "silver": 2
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "bella-terra",
+    "name": "Bella Terra RyC",
+    "city": "Jakarta",
+    "address": "Bella Terra Lifestyle Center, Kelapa Gading Timur, Jakarta Utara",
+    "studios": {
+      "gold": 1,
+      "silver": 5
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "buaran-plaza",
+    "name": "Buaran Plaza RyC",
+    "city": "Jakarta",
+    "address": "Buaran Plaza, Jl. Radin Inten II, Duren Sawit, Jakarta Timur",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "cibubur-junction",
+    "name": "Icon Cibubur RyC",
+    "city": "Jakarta",
+    "address": "Cibubur Junction Lantai 3, Jl. Jambore, Jakarta Timur",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "fx-sudirman",
+    "name": "FX Sudirman RyC",
+    "city": "Jakarta",
+    "address": "FX Sudirman Lantai 7, Jl. Jend. Sudirman, Jakarta Pusat",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "gajah-mada-plaza",
+    "name": "Gajah Mada Plaza RyC",
+    "city": "Jakarta",
+    "address": "Gajah Mada Plaza Lantai 5, Gambir, Jakarta Pusat",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "green-pramuka-mall",
+    "name": "Green Pramuka RyC",
+    "city": "Jakarta",
+    "address": "Green Pramuka Mall, Rawasari, Cempaka Putih, Jakarta Pusat",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "kebayoran-park-mall",
+    "name": "Kebayoran Park Mall RyC",
+    "city": "Jakarta",
+    "address": "Kebayoran Park Mall, Kebayoran Lama, Jakarta Selatan",
+    "studios": {
+      "gold": 1,
+      "silver": 2
+    },
+    "totalStudios": 3
+  },
+  {
+    "id": "lippo-mall-nusantara",
+    "name": "Lippo Mall Nusantara RyC",
+    "city": "Jakarta",
+    "address": "Lippo Mall Nusantara, Kuningan Barat, Jakarta Selatan",
+    "studios": {
+      "gold": 1,
+      "silver": 2
+    },
+    "totalStudios": 3
+  },
+  {
+    "id": "pluit-village",
+    "name": "Pluit Village RyC",
+    "city": "Jakarta",
+    "address": "Pluit Village Lantai 4, Jl. Pluit Indah Raya, Jakarta Utara",
+    "studios": {
+      "gold": 1,
+      "silver": 4
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "sunter-mall",
+    "name": "Sunter Mall RyC",
+    "city": "Jakarta",
+    "address": "Sunter Mall Lantai 3, Danau Sunter Utara, Jakarta Utara",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "transmart-cempaka-putih",
+    "name": "Transmart Cempaka Putih RyC",
+    "city": "Jakarta",
+    "address": "Transmart Cempaka Putih, Jl. Jenderal Ahmad Yani, Jakarta Pusat",
+    "studios": {
+      "gold": 1,
+      "silver": 4
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "kalibata-city-square",
+    "name": "Kalibata City Square RyC",
+    "city": "Jakarta",
+    "address": "Kalibata City Square LG, Jl. Raya Kalibata, Jakarta Selatan",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "tamini-square",
+    "name": "Tamini Square RyC",
+    "city": "Jakarta",
+    "address": "Tamini Square Lantai 2, Pinang Ranti, Jakarta Timur",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "mangga-dua-square",
+    "name": "Mangga Dua Square RyC",
+    "city": "Jakarta",
+    "address": "Mangga Dua Square Lantai 3, Gunung Sahari, Jakarta Utara",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "poins-mall",
+    "name": "Poins Mall RyC",
+    "city": "Jakarta",
+    "address": "Poins Mall Lebak Bulus Lantai 3, Jakarta Selatan",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "pondok-kelapa-town-square",
+    "name": "Pondok Kelapa Town Square RyC",
+    "city": "Jakarta",
+    "address": "Pondok Kelapa Town Square, Duren Sawit, Jakarta Timur",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "slipi-jaya",
+    "name": "Slipi Jaya RyC",
+    "city": "Jakarta",
+    "address": "Plaza Slipi Jaya Lantai 4, Jl. Letjen S. Parman, Jakarta Barat",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "grand-galaxy-park",
+    "name": "Grand Galaxy Park RyC",
+    "city": "Bekasi",
+    "address": "Grand Galaxy Park Mall, Jaka Setia, Bekasi Selatan",
+    "studios": {
+      "imax": 1,
+      "fourdx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 2
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "lagoon-avenue-bekasi",
+    "name": "Lagoon Avenue RyC",
+    "city": "Bekasi",
+    "address": "Lagoon Avenue, Grand Kamala Lagoon, Bekasi Selatan",
+    "studios": {
+      "gold": 1,
+      "silver": 2
+    },
+    "totalStudios": 3
+  },
+  {
+    "id": "bekasi-cyber-park",
+    "name": "Bekasi Cyber Park RyC",
+    "city": "Bekasi",
+    "address": "Bekasi Cyber Park (BCP), Jl. KH. Noer Ali, Bekasi Selatan",
+    "studios": {
+      "silver": 9
+    },
+    "totalStudios": 9
+  },
+  {
+    "id": "bekasi-trade-center",
+    "name": "Bekasi Trade Center RyC",
+    "city": "Bekasi",
+    "address": "Bekasi Trade Center (BTC), Jl. H. Joyo Martono, Bekasi Timur",
+    "studios": {
+      "silver": 6
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "blu-plaza",
+    "name": "Blu Plaza RyC",
+    "city": "Bekasi",
+    "address": "Blu Plaza, Jl. Chairil Anwar, Margahayu, Bekasi Timur",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "living-plaza-jababeka",
+    "name": "Living Plaza Jababeka RyC",
+    "city": "Cikarang",
+    "address": "Living Plaza Jababeka, Cikarang Utara",
+    "studios": {
+      "gold": 1,
+      "silver": 4
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "mall-lippo-cikarang",
+    "name": "Lippo Mall Cikarang RyC",
+    "city": "Cikarang",
+    "address": "Mall Lippo Cikarang, Jl. M.H. Thamrin, Cikarang Selatan",
+    "studios": {
+      "silver": 6
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "distrik-1-meikarta",
+    "name": "Distrik 1 Meikarta RyC",
+    "city": "Cikarang",
+    "address": "Distrik 1 Meikarta, Cibatu, Cikarang Selatan",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "sadang-terminal-square",
+    "name": "Sadang Terminal Square RyC",
+    "city": "Purwakarta",
+    "address": "Sadang Terminal Square, Jl. Veteran No. 1, Purwakarta",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "tecnomart",
+    "name": "Tecnomart RyC",
+    "city": "Cikampek",
+    "address": "Tecnomart, Galuh Mas Boulevard, Karawang / Cikampek",
+    "studios": {
+      "gold": 1,
+      "silver": 2
+    },
+    "totalStudios": 3
+  },
+  {
+    "id": "cikampek-mall",
+    "name": "Cikampek Mall RyC",
+    "city": "Cikampek",
+    "address": "Cikampek Mall, Jl. Ir. H. Juanda, Cikampek",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "festive-walk",
+    "name": "Festive Walk RyC",
+    "city": "Cikampek",
+    "address": "Festive Walk, Kawasan Galuh Mas, Karawang / Cikampek",
+    "studios": {
+      "silver": 7
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "23-paskal",
+    "name": "23 Paskal RyC",
+    "city": "Bandung",
+    "address": "23 Paskal Lantai 3, Paskal Hyper Square, Pasir Kaliki, Bandung",
+    "studios": {
+      "imax": 1,
+      "screenx": 1,
+      "fourdx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 3
+    },
+    "pricing": {
+      "imax": {
+        "weekday": 50000,
+        "friday": 60000,
+        "weekend": 70000
+      },
+      "screenx": {
+        "weekday": 55000,
+        "friday": 65000,
+        "weekend": 75000
+      },
+      "fourdx": {
+        "weekday": 80000,
+        "friday": 95000,
+        "weekend": 110000
+      },
+      "diamond": {
+        "weekday": 150000,
+        "friday": 155000,
+        "weekend": 350000
+      },
+      "gold": {
+        "weekday": 90000,
+        "friday": 120000,
+        "weekend": 150000
+      },
+      "silver": {
+        "weekday": 45000,
+        "friday": 55000,
+        "weekend": 65000
+      }
+    },
+    "totalStudios": 8
+  },
+  {
+    "id": "paris-van-java",
+    "name": "Paris Van Java RyC",
+    "city": "Bandung",
+    "address": "Paris Van Java Concourse Level, Jl. Sukajadi No. 131-139, Bandung",
+    "studios": {
+      "imax": 1,
+      "screenx": 1,
+      "fourdx": 1,
+      "diamond": 1,
+      "gold": 1,
+      "silver": 4
+    },
+    "totalStudios": 9
+  },
+  {
+    "id": "bec-mall",
+    "name": "BEC Mall RyC",
+    "city": "Bandung",
+    "address": "Bandung Electronic Center (BEC) Lantai 3, Jl. Purnawarman, Bandung",
+    "studios": {
+      "gold": 1,
+      "silver": 6
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "kings-shopping-center",
+    "name": "Kings Shopping Center RyC",
+    "city": "Bandung",
+    "address": "Kings Shopping Center Lantai 5, Jl. Kepatihan, Bandung",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "metro-indah-mall",
+    "name": "Metro Indah Mall RyC",
+    "city": "Bandung",
+    "address": "Metro Indah Mall (MIM), Jl. Soekarno - Hatta, Bandung",
+    "studios": {
+      "gold": 1,
+      "silver": 5
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "istana-plaza",
+    "name": "Istana Plaza RyC",
+    "city": "Bandung",
+    "address": "Istana Plaza Lantai 3, Jl. Pasir Kaliki, Bandung",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "miko-mall",
+    "name": "Miko Mall RyC",
+    "city": "Bandung",
+    "address": "Miko Mall Kopo Lantai 3A, Jl. Raya Kopo, Bandung",
+    "studios": {
+      "silver": 7
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "grage-city-mall",
+    "name": "Grage City Mall RyC",
+    "city": "Cirebon",
+    "address": "Grage City Mall, Pegambiran, Lemahwungkuk, Cirebon",
+    "studios": {
+      "silver": 7
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "transmart-cirebon",
+    "name": "Transmart Cirebon RyC",
+    "city": "Cirebon",
+    "address": "Transmart Cirebon, Jl. Dr. Cipto Mangunkusumo, Cirebon",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "pacific-tegal",
+    "name": "Pacific Tegal RyC",
+    "city": "Tegal",
+    "address": "Pacific Mall Tegal Lantai 3, Jl. Mayjend Sutoyo, Tegal",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "transmart-tegal",
+    "name": "Transmart Tegal RyC",
+    "city": "Tegal",
+    "address": "Transmart Tegal, Jl. Kolonel Sugiono, Tegal",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "rita-supermall",
+    "name": "Rita Supermall RyC",
+    "city": "Purwokerto",
+    "address": "Rita Supermall Purwokerto Lantai 3, Jl. Jend. Soedirman, Purwokerto",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "pakuwon-mall-jogja",
+    "name": "Pakuwon Mall Jogja RyC",
+    "city": "Yogyakarta",
+    "address": "Pakuwon Mall Jogja Lantai 2, Ring Road Utara, Sleman, Yogyakarta",
+    "studios": {
+      "imax": 1,
+      "fourdx": 1,
+      "gold": 1,
+      "silver": 2,
+      "screenx": 1
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "j-walk-mall",
+    "name": "J-Walk RyC",
+    "city": "Yogyakarta",
+    "address": "J-Walk Mall, Babarsari No. 2, Sleman, Yogyakarta",
+    "studios": {
+      "gold": 1,
+      "silver": 6
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "transmart-maguwo",
+    "name": "Transmart Maguwo RyC",
+    "city": "Yogyakarta",
+    "address": "Transmart Maguwo, Jl. Raya Solo KM 8, Sleman, Yogyakarta",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "lippo-plaza-jogja",
+    "name": "Lippo Plaza Jogja RyC",
+    "city": "Yogyakarta",
+    "address": "Lippo Plaza Jogja, Jl. Laksda Adisucipto, Yogyakarta",
+    "studios": {
+      "gold": 1,
+      "silver": 5
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "java-supermall",
+    "name": "Java Supermall RyC",
+    "city": "Semarang",
+    "address": "Java Supermall Lantai 3, Jl. MT Haryono, Semarang",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "transmart-solo",
+    "name": "Transmart Solo RyC",
+    "city": "Solo",
+    "address": "Transmart Pabelan, Kartasura, Solo / Surakarta",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "ponorogo-city-center",
+    "name": "Ponorogo City Center RyC",
+    "city": "Ponorogo",
+    "address": "Ponorogo City Center, Jl. Ir. H. Juanda, Ponorogo",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "plaza-lawu",
+    "name": "Plaza Lawu RyC",
+    "city": "Madiun",
+    "address": "Plaza Lawu Madiun, Jl. Kartini No. 18, Madiun",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "kediri-mall",
+    "name": "Kediri Mall RyC",
+    "city": "Kediri",
+    "address": "Kediri Mall, Jl. Hayam Wuruk No. 46, Kediri",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "blitar-square",
+    "name": "Blitar Square RyC",
+    "city": "Blitar",
+    "address": "Blitar Square, Jl. Merdeka No. 10, Blitar",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "sunrise-mall",
+    "name": "Sunrise Mall RyC",
+    "city": "Mojokerto",
+    "address": "Sunrise Mall, Jl. Benteng Pancasila, Mojokerto",
+    "studios": {
+      "silver": 6
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "lippo-plaza-batu",
+    "name": "Lippo Plaza Batu RyC",
+    "city": "Batu",
+    "address": "Lippo Plaza Batu, Jl. Diponegoro No. 1, Batu",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "malang-city-point",
+    "name": "Malang City Point RyC",
+    "city": "Malang",
+    "address": "Malang City Point, Jl. Terusan Dieng No. 32, Malang",
+    "studios": {
+      "silver": 3
+    },
+    "totalStudios": 3
+  },
+  {
+    "id": "malang-town-square",
+    "name": "Malang Town Square RyC",
+    "city": "Malang",
+    "address": "Malang Town Square (Matos) Lantai 3, Jl. Veteran, Malang",
+    "studios": {
+      "gold": 2,
+      "silver": 4
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "lippo-plaza-sidoarjo",
+    "name": "Lippo Plaza Sidoarjo RyC",
+    "city": "Sidoarjo",
+    "address": "Lippo Plaza Sidoarjo, Jl. Jati No. 1, Sidoarjo",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "icon-mall-gresik",
+    "name": "Icon Mall Gresik RyC",
+    "city": "Gresik",
+    "address": "Icon Mall Gresik, Jl. Dr. Wahidin Sudirohusodo, Gresik",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "marvell-city-mall",
+    "name": "Marvell City Mall RyC",
+    "city": "Surabaya",
+    "address": "Marvell City Mall Lantai 3, Jl. Ngagel No. 123, Surabaya",
+    "studios": {
+      "fourdx": 1,
+      "gold": 1,
+      "silver": 5
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "bg-junction",
+    "name": "BG Junction RyC",
+    "city": "Surabaya",
+    "address": "BG Junction Mall Lantai 8, Jl. Bubutan, Surabaya",
+    "studios": {
+      "gold": 1,
+      "silver": 6
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "city-of-tomorrow",
+    "name": "City of Tomorrow RyC",
+    "city": "Surabaya",
+    "address": "City of Tomorrow (CITO) Lantai 2, Jl. Ahmad Yani, Surabaya",
+    "studios": {
+      "gold": 1,
+      "silver": 5
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "maspion-square",
+    "name": "Maspion Square RyC",
+    "city": "Surabaya",
+    "address": "Maspion Square, Jl. Ahmad Yani No. 73, Surabaya",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "wijaya-kusuma",
+    "name": "Wijaya Kusuma RyC",
+    "city": "Probolinggo",
+    "address": "Jl. Suroyo No. 22, Tisnonegaran, Probolinggo",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "roxy-square-jember",
+    "name": "Roxy Square RyC",
+    "city": "Jember",
+    "address": "Roxy Square, Jl. Hayam Wuruk No. 50-58, Jember",
+    "studios": {
+      "gold": 1,
+      "silver": 5
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "lippo-plaza-jember",
+    "name": "Lippo Plaza Jember RyC",
+    "city": "Jember",
+    "address": "Lippo Plaza Jember, Jl. Gajah Mada No. 106, Jember",
+    "studios": {
+      "silver": 6
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "citimall-ketapang",
+    "name": "Citimall Ketapang RyC",
+    "city": "Ketapang",
+    "address": "Citimall Ketapang, Jl. Gatot Subroto, Ketapang",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "citimall-sampit",
+    "name": "Citimall Sampit RyC",
+    "city": "Sampit",
+    "address": "Citimall Sampit, Jl. Jenderal Sudirman KM 1.5, Sampit",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "the-galeria",
+    "name": "The Galeria RyC",
+    "city": "Banjarmasin",
+    "address": "The Galeria, Jl. Pangeran Samudera, Banjarmasin",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "qmall-banjarbaru",
+    "name": "Qmall RyC",
+    "city": "Banjarbaru",
+    "address": "Qmall Banjarbaru, Jl. A. Yani KM 36.8, Banjarbaru",
+    "studios": {
+      "gold": 1,
+      "silver": 5
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "plaza-balikpapan",
+    "name": "Plaza Balikpapan RyC",
+    "city": "Balikpapan",
+    "address": "Plaza Balikpapan, Jl. Jenderal Sudirman No. 1, Balikpapan",
+    "studios": {
+      "imax": 1,
+      "fourdx": 1,
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "living-plaza-balikpapan",
+    "name": "Living Plaza Balikpapan RyC",
+    "city": "Balikpapan",
+    "address": "Living Plaza Balikpapan, Jl. MT Haryono, Balikpapan",
+    "studios": {
+      "gold": 1,
+      "silver": 4,
+      "screenx": 1
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "plaza-mulia",
+    "name": "Plaza Mulia RyC",
+    "city": "Samarinda",
+    "address": "Plaza Mulia, Jl. Bhayangkara No. 58, Samarinda",
+    "studios": {
+      "gold": 1,
+      "silver": 4
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "lippo-mall-kuta",
+    "name": "Lippo Mall Kuta RyC",
+    "city": "Bali",
+    "address": "Lippo Mall Kuta, Jl. Kartika Plaza, Kuta, Badung, Bali",
+    "studios": {
+      "diamond": 1,
+      "gold": 1,
+      "silver": 4
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "sidewall-jimbaran",
+    "name": "Sidewall Jimbaran RyC",
+    "city": "Bali",
+    "address": "Sidewall Jimbaran, Jl. Uluwatu No. 88, Jimbaran, Badung, Bali",
+    "studios": {
+      "gold": 1,
+      "silver": 3
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "lippo-plaza-sunset",
+    "name": "Lippo Plaza Sunset RyC",
+    "city": "Bali",
+    "address": "Lippo Plaza Sunset Road, Kuta, Bali",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "plaza-renon",
+    "name": "Plaza Renon RyC",
+    "city": "Bali",
+    "address": "Plaza Renon, Jl. Raya Puputan, Renon, Denpasar, Bali",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "transmart-mataram",
+    "name": "Transmart Mataram RyC",
+    "city": "Mataram",
+    "address": "Transmart Mataram, Jl. Bung Karno, Mataram, NTB",
+    "studios": {
+      "silver": 5
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "lippo-plaza-kupang",
+    "name": "Lippo Plaza Kupang RyC",
+    "city": "Kupang",
+    "address": "Lippo Plaza Kupang, Jl. Veteran No. 1, Oebobo, Kupang, NTT",
+    "studios": {
+      "silver": 6
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "phinisi-point-mall",
+    "name": "Phinisi Point Mall RyC",
+    "city": "Makassar",
+    "address": "Phinisi Point Mall, Jl. Metro Tanjung Bunga, Makassar",
+    "studios": {
+      "gold": 2,
+      "silver": 4
+    },
+    "totalStudios": 6
+  },
+  {
+    "id": "panakkukang-square",
+    "name": "Panakkukang Square RyC",
+    "city": "Makassar",
+    "address": "Panakkukang Square, Jl. Adhyaksa No. 1, Makassar",
+    "studios": {
+      "gold": 1,
+      "silver": 4
+    },
+    "totalStudios": 5
+  },
+  {
+    "id": "lippo-plaza-kendari",
+    "name": "Lippo Plaza Kendari RyC",
+    "city": "Kendari",
+    "address": "Lippo Plaza Kendari, Jl. M.T. Haryono, Kendari",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "lippo-plaza-buton",
+    "name": "Lippo Plaza Buton RyC",
+    "city": "Baubau",
+    "address": "Lippo Plaza Buton, Jl. Pahlawan, Baubau",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  },
+  {
+    "id": "lippo-plaza-manado",
+    "name": "Lippo Plaza Manado RyC",
+    "city": "Manado",
+    "address": "Lippo Plaza Manado, Jl. A.A. Maramis, Mapanget, Manado",
+    "studios": {
+      "gold": 1,
+      "silver": 6
+    },
+    "totalStudios": 7
+  },
+  {
+    "id": "paragon-square",
+    "name": "Paragon Square RyC",
+    "city": "Sorong",
+    "address": "Paragon Square, Jl. Jenderal Sudirman No. 1, Sorong, Papua Barat Daya",
+    "studios": {
+      "silver": 4
+    },
+    "totalStudios": 4
+  }
+]

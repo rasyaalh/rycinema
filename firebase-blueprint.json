@@ -1,0 +1,52 @@
+{
+  "entities": {
+    "Cinema": {
+      "title": "Cinema",
+      "description": "Cinema location with studio configurations and pricing",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string"
+        },
+        "address": {
+          "type": "string"
+        },
+        "studios": {
+          "type": "object"
+        },
+        "pricing": {
+          "type": "object"
+        },
+        "totalStudios": {
+          "type": "number"
+        },
+        "isDeleted": {
+          "type": "boolean"
+        },
+        "updatedAt": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "city",
+        "address",
+        "studios",
+        "totalStudios"
+      ]
+    }
+  },
+  "firestore": {
+    "/cinemas/{cinemaId}": {
+      "schema": "Cinema",
+      "description": "Collection of all cinema venues, studio types, and pricing"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#2a0d13"/>
+      <stop offset="100%" stop-color="#07080b"/>
+    </radialGradient>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#dc2626" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGlow)"/>
+  <rect width="504" height="504" x="4" y="4" rx="108" fill="none" stroke="url(#redGrad)" stroke-width="6" opacity="0.6"/>
+
+  <!-- Cinema Reel & R Mark -->
+  <g filter="url(#shadow)">
+    <!-- Film Reel Center -->
+    <circle cx="256" cy="240" r="140" fill="#141722" stroke="url(#redGrad)" stroke-width="14"/>
+    <circle cx="256" cy="240" r="100" fill="none" stroke="#262b3d" stroke-dasharray="16 12" stroke-width="8"/>
+    
+    <!-- Reel Holes -->
+    <circle cx="256" cy="165" r="22" fill="#07080b" stroke="url(#redGrad)" stroke-width="4"/>
+    <circle cx="320" cy="210" r="22" fill="#07080b" stroke="url(#redGrad)" stroke-width="4"/>
+    <circle cx="300" cy="290" r="22" fill="#07080b" stroke="url(#redGrad)" stroke-width="4"/>
+    <circle cx="212" cy="290" r="22" fill="#07080b" stroke="url(#redGrad)" stroke-width="4"/>
+    <circle cx="192" cy="210" r="22" fill="#07080b" stroke="url(#redGrad)" stroke-width="4"/>
+
+    <!-- Stylized "R" in Gold/White Center -->
+    <text x="256" y="278" font-family="'League Spartan', 'Arial Black', sans-serif" font-weight="900" font-size="110" fill="url(#goldGrad)" text-anchor="middle" letter-spacing="-2">R</text>
+  </g>
+
+  <!-- Text: RyCinema -->
+  <text x="256" y="445" font-family="'League Spartan', sans-serif" font-weight="900" font-size="44" fill="#ffffff" text-anchor="middle" letter-spacing="4">RYCINEMA</text>
+  <text x="256" y="475" font-family="sans-serif" font-weight="700" font-size="16" fill="#ef4444" text-anchor="middle" letter-spacing="6">NETWORKS</text>
+</svg>

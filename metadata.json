@@ -1,0 +1,6 @@
+{
+  "name": "RyCinema - Jaringan Bioskop & Studio",
+  "description": "Eksplorasi lokasi bioskop RyCinema di seluruh kota di Indonesia, informasi cabang bioskop, ragam tipe studio eksklusif, dan daftar harga tiket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
